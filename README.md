@@ -9,4 +9,5 @@ This project requires a Java 17 runtime.
 ## Credits
 
 Development: Adam Montgomery
+
 Assets are courtesy of Studio MDHR.
